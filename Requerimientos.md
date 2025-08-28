@@ -1,4 +1,4 @@
-# 📋Requerimientos Funcionales de la Aplicación de Gestión de Biblioteca
+# 📋Requerimientos Funcionales
 
 ## 📌1. Gestión de Libros
 
