@@ -1,85 +1,110 @@
-# 📌Gestión de libros
-## Alta de registros
-- **Historia de usuario:** Como bibliotecario quiero dar de alta nuevos libros para mantener la colección actualizada.  
-- **Issue:** #1  
-- **Comentarios:** Validar campos obligatorios (título, autor, ISBN).  
+# Requerimientos Funcionales de la Aplicación de Gestión de Biblioteca
 
-## Edición de registros
-- **Historia de usuario:** Como bibliotecario quiero editar la información de un libro para corregir errores o actualizar datos.  
-- **Issue:** #2  
-- **Comentarios:** Control de duplicados.  
+## 1. Gestión de Libros
 
-## Baja de registros
-- **Historia de usuario:** Como bibliotecario quiero dar de baja un libro para depurar el inventario.  
-- **Issue:** #3  
-- **Comentarios:** Mantener registro histórico de bajas.  
+### 1.1 Alta, edición y baja de libros
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero poder registrar, editar o eliminar libros en el sistema para mantener el catálogo actualizado.  
+- **Criterios de aceptación:**  
+  - Formulario de registro con título, autor, ISBN, categoría, editorial, año de publicación y número de ejemplares.  
+  - Validación de campos obligatorios.  
+  - Confirmación antes de eliminar un registro.  
 
----
+### 1.2 Búsqueda y filtrado avanzado
+- **Historia de usuario (Bibliotecario/Estudiante):**  
+  Como usuario quiero buscar y filtrar libros por título, autor, categoría o ISBN para encontrar fácilmente el material que necesito.  
+- **Criterios de aceptación:**  
+  - Campo de búsqueda con filtros combinables.  
+  - Resultados mostrados en lista o tabla con paginación.  
 
-# 📌Búsqueda y filtrado
-## Búsqueda por título
-- **Historia de usuario:** Como usuario quiero buscar libros por título para encontrarlos fácilmente.  
-- **Issue:** #4  
-- **Comentarios:** Tolerancia a mayúsculas/minúsculas.  
-
-## Filtrado por autor, categoría o ISBN
-- **Historia de usuario:** Como usuario quiero filtrar libros por autor, categoría o ISBN para refinar la búsqueda.  
-- **Issue:** #5  
-- **Comentarios:** Considerar búsqueda parcial (ej. coincidencias).  
+### 1.3 Disponibilidad de libros
+- **Historia de usuario (Estudiante):**  
+  Como estudiante quiero consultar la disponibilidad de un libro para saber si está prestado o disponible.  
+- **Criterios de aceptación:**  
+  - Estado visible en los resultados de búsqueda.  
+  - Opción de ver número de ejemplares disponibles y reservados.  
 
 ---
 
-# 📌Gestión de préstamos y devoluciones
-## Registro de préstamos
-- **Historia de usuario:** Como bibliotecario quiero registrar un préstamo con fecha de devolución para llevar control de ejemplares.  
-- **Issue:** #6  
-- **Comentarios:** Validar disponibilidad antes de registrar.  
+## 2. Gestión de Préstamos y Devoluciones
 
-## Devolución de ejemplares
-- **Historia de usuario:** Como bibliotecario quiero actualizar el estado del libro al devolverse para reflejar disponibilidad.  
-- **Issue:** #7  
-- **Comentarios:** Estado pasa automáticamente a “disponible”.  
+### 2.1 Registro de préstamos
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero registrar un préstamo indicando fecha de entrega y devolución estimada para controlar los tiempos de uso.  
+- **Criterios de aceptación:**  
+  - Selección del libro y estudiante desde listas.  
+  - Cálculo automático de fecha de devolución (según política de la biblioteca).  
 
-## Control de disponibilidad
-- **Historia de usuario:** Como usuario quiero ver si un libro está disponible antes de solicitarlo.  
-- **Issue:** #8  
-- **Comentarios:** Mostrar “disponible” o “prestado” en la ficha del libro.  
+### 2.2 Devolución de ejemplares
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero registrar la devolución de un libro para actualizar el inventario.  
+- **Criterios de aceptación:**  
+  - Cambio automático del estado del ejemplar a "disponible".  
+  - Registro en el historial de préstamos.  
 
----
+### 2.3 Control de disponibilidad
+- **Historia de usuario (Sistema):**  
+  El sistema debe actualizar automáticamente la disponibilidad de los ejemplares cuando se registren préstamos o devoluciones.  
 
-# 📌Alertas automáticas
-## Notificación de vencimiento
-- **Historia de usuario:** Como usuario quiero recibir un correo cuando se acerque la fecha de devolución para evitar retrasos.  
-- **Issue:** #9  
-- **Comentarios:** Notificación automática 2 días antes de la fecha límite.  
-
----
-
-# 📌Reportes
-## Inventario actual
-- **Historia de usuario:** Como administrador quiero generar un reporte de inventario actual para conocer el estado de la biblioteca.  
-- **Issue:** #10  
-- **Comentarios:** Exportable en PDF/Excel.  
-
-## Historial de préstamos
-- **Historia de usuario:** Como administrador quiero ver el historial de préstamos para analizar patrones de uso.  
-- **Issue:** #11  
-- **Comentarios:** Filtrar por fechas y usuarios.  
-
-## Libros más solicitados
-- **Historia de usuario:** Como administrador quiero consultar los libros más solicitados para planificar adquisiciones.  
-- **Issue:** #12  
-- **Comentarios:** Mostrar ranking por número de préstamos.  
+### 2.4 Reservación de libros
+- **Historia de usuario (Estudiante):**  
+  Como estudiante quiero reservar un libro en línea para asegurarme de poder retirarlo cuando esté disponible.  
+- **Criterios de aceptación:**  
+  - Notificación al estudiante cuando el ejemplar reservado quede disponible.  
+  - Límite de reservas activas por usuario.  
 
 ---
 
-# 📌Gestión de usuarios
-## Creación de cuentas con roles
-- **Historia de usuario:** Como administrador quiero crear cuentas de usuario con distintos roles para gestionar accesos.  
-- **Issue:** #13  
-- **Comentarios:** Roles: admin, bibliotecario, lector.  
+## 3. Alertas Automáticas
 
-## Administración de cuentas
-- **Historia de usuario:** Como administrador quiero editar o eliminar cuentas para mantener el sistema actualizado.  
-- **Issue:** #14  
-- **Comentarios:** Registro de auditoría de cambios.  
+### 3.1 Notificaciones de vencimiento
+- **Historia de usuario (Estudiante):**  
+  Como estudiante quiero recibir un correo electrónico cuando se acerque la fecha de devolución para evitar retrasos.  
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero que el sistema notifique automáticamente los préstamos próximos a vencer para facilitar el seguimiento.  
+- **Criterios de aceptación:**  
+  - Envío automático 2 días antes de la fecha límite.  
+  - Recordatorio adicional en caso de retraso.  
+
+---
+
+## 4. Reportes
+
+### 4.1 Reporte de inventario
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero generar un reporte del inventario actual para conocer el estado de los recursos disponibles.  
+- **Criterios de aceptación:**  
+  - Exportación en formato PDF/Excel.  
+
+### 4.2 Historial de préstamos
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero consultar el historial de préstamos para tener trazabilidad de los ejemplares.  
+
+### 4.3 Libros más solicitados
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero visualizar cuáles son los libros más solicitados para optimizar adquisiciones.  
+
+---
+
+## 5. Gestión de Usuarios
+
+### 5.1 Creación de cuentas
+- **Historia de usuario (Bibliotecario):**  
+  Como bibliotecario quiero registrar cuentas de estudiantes y bibliotecarios para controlar el acceso al sistema.  
+- **Criterios de aceptación:**  
+  - Formulario de registro con datos básicos (nombre, correo, rol).  
+  - Validación de correo único.  
+
+### 5.2 Roles y permisos
+- **Historia de usuario (Sistema):**  
+  El sistema debe permitir diferenciar roles con distintos niveles de acceso (Bibliotecario vs Estudiante).  
+- **Criterios de aceptación:**  
+  - Los estudiantes no pueden modificar registros de libros.  
+  - Los bibliotecarios tienen acceso a todos los módulos administrativos.  
+
+### 5.3 Autenticación
+- **Historia de usuario (Todos los usuarios):**  
+  Como usuario quiero iniciar sesión de manera segura para acceder a mis funciones según mi rol.  
+- **Criterios de aceptación:**  
+  - Inicio de sesión con correo y contraseña.  
+  - Recuperación de contraseña vía correo electrónico.  
