@@ -1,6 +1,6 @@
-# Requerimientos Funcionales de la Aplicación de Gestión de Biblioteca
+# 📋Requerimientos Funcionales de la Aplicación de Gestión de Biblioteca
 
-## 1. Gestión de Libros
+## 📌1. Gestión de Libros
 
 ### 1.1 Alta, edición y baja de libros
 - **Historia de usuario (Bibliotecario):**  
@@ -26,7 +26,7 @@
 
 ---
 
-## 2. Gestión de Préstamos y Devoluciones
+## 📌2. Gestión de Préstamos y Devoluciones
 
 ### 2.1 Registro de préstamos
 - **Historia de usuario (Bibliotecario):**  
@@ -55,7 +55,7 @@
 
 ---
 
-## 3. Alertas Automáticas
+## 📌3. Alertas Automáticas
 
 ### 3.1 Notificaciones de vencimiento
 - **Historia de usuario (Estudiante):**  
@@ -68,7 +68,7 @@
 
 ---
 
-## 4. Reportes
+## 📌4. Reportes
 
 ### 4.1 Reporte de inventario
 - **Historia de usuario (Bibliotecario):**  
@@ -86,7 +86,7 @@
 
 ---
 
-## 5. Gestión de Usuarios
+## 📌5. Gestión de Usuarios
 
 ### 5.1 Creación de cuentas
 - **Historia de usuario (Bibliotecario):**  
