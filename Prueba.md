@@ -1,4 +1,4 @@
-# Gestión de libros
+# 📌Gestión de libros
 ## Alta de registros
 - **Historia de usuario:** Como bibliotecario quiero dar de alta nuevos libros para mantener la colección actualizada.  
 - **Issue:** #1  
@@ -16,7 +16,7 @@
 
 ---
 
-# Búsqueda y filtrado
+# 📌Búsqueda y filtrado
 ## Búsqueda por título
 - **Historia de usuario:** Como usuario quiero buscar libros por título para encontrarlos fácilmente.  
 - **Issue:** #4  
@@ -29,7 +29,7 @@
 
 ---
 
-# Gestión de préstamos y devoluciones
+# 📌Gestión de préstamos y devoluciones
 ## Registro de préstamos
 - **Historia de usuario:** Como bibliotecario quiero registrar un préstamo con fecha de devolución para llevar control de ejemplares.  
 - **Issue:** #6  
@@ -47,7 +47,7 @@
 
 ---
 
-# Alertas automáticas
+# 📌Alertas automáticas
 ## Notificación de vencimiento
 - **Historia de usuario:** Como usuario quiero recibir un correo cuando se acerque la fecha de devolución para evitar retrasos.  
 - **Issue:** #9  
@@ -55,7 +55,7 @@
 
 ---
 
-# Reportes
+# 📌Reportes
 ## Inventario actual
 - **Historia de usuario:** Como administrador quiero generar un reporte de inventario actual para conocer el estado de la biblioteca.  
 - **Issue:** #10  
@@ -73,7 +73,7 @@
 
 ---
 
-# Gestión de usuarios
+# 📌Gestión de usuarios
 ## Creación de cuentas con roles
 - **Historia de usuario:** Como administrador quiero crear cuentas de usuario con distintos roles para gestionar accesos.  
 - **Issue:** #13  
